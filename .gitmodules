@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/HaiLamdz/Trip-ai-fe.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/HaiLamdz/Trip-ai-be.git
